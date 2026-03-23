@@ -1,0 +1,163 @@
+
+/* General Settings */
+
+body {
+  background-color: #f7f8fc;
+  font-family: "Mulish", sans-serif;
+  color: #252733;
+  min-width: 520px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #252733;
+  margin: 0;
+}
+
+/* Sidebar */
+
+.sidebar {
+  background-color: #2d2c31;
+  min-width: 220px;
+}
+
+.sidebar-icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 12px;
+  opacity: 0.8;
+}
+
+.me-2 {
+  font-weight: 600;
+}
+
+aside {
+  border-right: 1px solid #e0e0e0;
+}
+
+.nav-link {
+  color: #9fa2b4;
+  font-weight: 500;
+  padding: 0.6rem 1rem;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #9fa2b4;
+  text-decoration: none;
+}
+
+/* Sidebar section divider */
+aside hr {
+  border-color: #e0e0e0;
+  margin: 1.5rem 0;
+}
+
+aside .fw-bold {
+  color: #a5a5a5;
+  font-weight: 00;
+}
+
+aside .nav-link {
+  display: flex;
+  align-items: center;
+}
+
+/* Navbar */
+
+.navbar {
+  height: 64px;
+}
+
+.navbar-brand {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.navbar .btn {
+  color: #9fa2b4;
+}
+
+.navbar .btn:hover {
+  color: #252733;
+}
+
+.graph-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.legend-dash {
+  width: 16px;
+  height: 3px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+/* Makes the top boxes glow blue when hovering over them */
+.stat-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.stat-card:hover {
+  box-shadow: 0 0 0 3px rgba(55, 81, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+/* Sidebar Link Overrides*/
+
+aside .nav-link,
+aside .nav-link:visited,
+aside .nav-link:focus,
+aside .nav-link:active {
+  color: #9fa2b4 !important;
+}
+
+aside .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #9fa2b4 !important;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+/* Media Queries */
+
+/* Keep navbar items on one line */
+@media (max-width: 992px) {
+  .navbar {
+    white-space: nowrap;
+  }
+
+  .navbar .d-flex {
+    flex-wrap: nowrap;
+  }
+
+  .navbar-brand {
+    flex-shrink: 1;
+  }
+
+  .navbar .ms-auto {
+    min-width: 200px;
+  }
+}
+
+/* Tighten padding on tablets */
+@media (max-width: 768px) {
+  section.p-4 {
+    padding: 1.5rem !important;
+  }
+
+  .navbar .d-flex span {
+    display: none;
+  }
+}
+
+/* Adjust sidebar text on small screens */
+@media (max-width: 600px) {
+  .sidebar .nav-link {
+    font-size: 0.85rem;
+  }
+}
